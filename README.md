@@ -1,6 +1,8 @@
 # ML-for-Science
 O Machine Learning for Science (MLFS) é uma plataforma desenvolvida para facilitar a aplicação de algoritmos de aprendizagem de máquina (Machine Learning) na pesquisa científica. O software reúne diferentes métodos de regressão, classificação e aprendizagem supervisionada em uma interface gráfica integrada e customizável, permitindo que pesquisadores desenvolvam, treinem, avaliem e utilizem modelos de Machine Learning a partir de seus próprios conjuntos de dados.
 
+<img width="2400" height="1800" alt="Regressão polinomial (abs )-4" src="https://github.com/user-attachments/assets/083d4b3c-b7fa-4b8d-8503-2279d1cd569d" />
+
 A plataforma foi concebida para tornar a aplicação de técnicas de Machine Learning mais acessível e flexível, permitindo que o usuário controle diferentes etapas do processo de modelagem sem necessariamente precisar implementar os algoritmos individualmente.
 
 O MLFS permite importar conjuntos de dados em formato tabular e selecionar as variáveis utilizadas no treinamento e na predição dos modelos. Entre os algoritmos implementados, estão:
