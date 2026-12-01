@@ -1,3 +1,4 @@
+<img width="987" height="507" alt="Captura de tela 2026-11-30 180730" src="https://github.com/user-attachments/assets/80b84531-9376-402e-b2c6-2a00d0a4878c" />
 # ML-for-Science
 O Machine Learning for Science (MLFS) é uma plataforma desenvolvida para facilitar a aplicação de algoritmos de aprendizagem de máquina (Machine Learning) na pesquisa científica. O software reúne diferentes métodos de regressão, classificação e aprendizagem supervisionada em uma interface gráfica integrada e customizável, permitindo que pesquisadores desenvolvam, treinem, avaliem e utilizem modelos de Machine Learning a partir de seus próprios conjuntos de dados.
 
@@ -17,6 +18,12 @@ O MLFS está em desenvolvimento contínuo, com aprimoramentos periódicos voltad
 ## Versão 1.0
 A primeira versão executável do MLFS está disponível na seção Releases deste repositório. Essa versão foi disponibilizada para utilização e avaliação no contexto do edital, contendo um conjunto inicial de algoritmos e funcionalidades de treinamento e predição.
 
+<img width="987" height="507" alt="V1" src="https://github.com/user-attachments/assets/bfdb493d-8985-4954-9b48-450f5c973ffa" />
+
+
 ## Versão 2.0
 
 A versão 2.0 encontra-se em desenvolvimento e otimização contínuos. Essa versão tem uma arquitetura mais flexível, ampliação das possibilidades de configuração dos modelos e maior controle sobre os processos de treinamento e otimização. Atualmente, seu desenvolvimento está sendo realizado diretamente no código-fonte, ainda sem uma versão executável distribuída.
+
+<img width="930" height="532" alt="V2" src="https://github.com/user-attachments/assets/ea014c32-5077-4bd5-990a-45bd860fb9bd" />
+
